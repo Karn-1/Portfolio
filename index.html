@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mohit's portfolio of software projects, built with a focus on backend development and useful web experiences." />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Mohit | Software Developer</title>
+    <script>
+      try {
+        if (localStorage.getItem('portfolio-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner container">
+        <a class="brand" href="#home" aria-label="Mohit, home">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span>Mohit<span class="brand-dot">.</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="#work">Projects</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <a class="mobile-resume" href="https://drive.google.com/file/d/1FuPiBmAoYA86ZidWT9NYBIn-oBjZwjqn/view?usp=sharing" target="_blank" rel="noreferrer">Resume ↗</a>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false" title="Toggle dark theme">
+            <svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.1A8.5 8.5 0 0 1 9.9 3.5a8.5 8.5 0 1 0 10.6 10.6Z" /></svg>
+            <svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19" /></svg>
+          </button>
+          <a class="resume-link" href="https://drive.google.com/file/d/1FuPiBmAoYA86ZidWT9NYBIn-oBjZwjqn/view?usp=sharing" target="_blank" rel="noreferrer">Resume <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero">
+        <div class="hero-inner container">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Software developer</p>
+            <h1>Hi, I’m Mohit.<br /><span>I build for the web.</span></h1>
+            <p>I enjoy turning ideas into practical software solutions, exploring new technologies, and challenging myself to solve real-world problems. My interests span full-stack development, backend engineering, data analysis, and AI.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">View projects <span aria-hidden="true">↓</span></a>
+              <a class="button button-secondary" href="mailto:mohit2024work@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-meta"><span class="location-dot"></span> Delhi, India <span class="meta-divider"></span> DTU · 2024–2028</div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="visual-ring ring-one"></div><div class="visual-ring ring-two"></div>
+            <div class="code-window">
+              <div class="code-title"><span class="window-dots"><i></i><i></i><i></i></span><span>about.js</span></div>
+              <div class="code-body">
+                <div><span class="code-line">01</span><span><b>const</b> developer = {</span></div>
+                <div><span class="code-line">02</span><span class="code-indent">name: <em>"Mohit"</em>,</span></div>
+                <div><span class="code-line">03</span><span class="code-indent">focus: <em>"Full stack"</em>,</span></div>
+                <div><span class="code-line">04</span><span class="code-indent">learning: <em>"AI"</em></span></div>
+                <div><span class="code-line">05</span><span>};</span></div>
+              </div>
+            </div>
+            <div class="visual-badge badge-react"><span>⚛</span> React</div>
+            <div class="visual-badge badge-node"><span>⬡</span> Node.js</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="work-section section">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> Portfolio</p>
+              <h2>Selected projects</h2>
+            </div>
+            <p>A collection of applications and tools I’ve built or am currently building.</p>
+          </div>
+
+          <article class="featured-project">
+            <a class="featured-image" href="https://dtumarketplace.vercel.app/" target="_blank" rel="noreferrer" aria-label="Visit DTU Marketplace live site">
+              <span class="browser-frame">
+                <span class="browser-bar" aria-hidden="true"><span class="window-dots"><i></i><i></i><i></i></span><span class="browser-address">dtumarketplace.vercel.app</span></span>
+                <img src="assets/dtu-marketplace.png" alt="DTU Marketplace homepage showing campus categories and product listings" />
+              </span>
+            </a>
+            <div class="featured-content">
+              <p class="project-kicker"><span class="status-dot"></span> Featured project</p>
+              <h3>DTU Marketplace</h3>
+              <p>A full-stack marketplace for DTU students to buy and sell pre-owned items, with listings, search, carts, and image uploads.</p>
+              <ul class="tags" aria-label="Technologies"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul>
+              <a class="button button-primary project-button" href="https://dtumarketplace.vercel.app/" target="_blank" rel="noreferrer">Visit live site <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-art uno-art" role="img" aria-label="Illustration of three colorful UNO-style playing cards">
+                <div class="playing-card card-blue"><span>4</span></div>
+                <div class="playing-card card-yellow"><span>7</span></div>
+                <div class="playing-card card-red"><span>2</span></div>
+              </div>
+              <div class="card-content">
+                <p class="project-kicker"><span class="status-dot progress-dot"></span> In progress</p>
+                <h3>UNO Multiplayer</h3>
+                <p>A multiplayer card game in development, with WebSockets for real-time, synchronized gameplay.</p>
+                <ul class="tags" aria-label="Technologies"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>WebSockets</li></ul>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-art screenshot-art">
+                <img src="assets/ipsec-project.png" alt="IPsec AI Security Analyzer dashboard preview" loading="lazy" />
+              </div>
+              <div class="card-content">
+                <p class="project-kicker">Project dashboard</p>
+                <h3>IPsec AI Security Analyzer</h3>
+                <p>An interactive dashboard for viewing analysis results and reports.</p>
+                <a class="inline-link" href="https://github.com/Karn-1/SIH-IPSec-VPN" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-art data-art" aria-hidden="true">
+                <div class="chart-window"><div class="chart-heading"><span>Student data</span><i></i></div><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+              </div>
+              <div class="card-content">
+                <p class="project-kicker">Data application</p>
+                <h3>DTU Student Data Pipeline</h3>
+                <p>A Streamlit dashboard for cleaning student records, filtering shortlists, and exporting results.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>Pandas</li><li>Streamlit</li></ul>
+                <a class="inline-link" href="https://github.com/Karn-1/Student-Data-Pipeline" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-art api-art" aria-hidden="true">
+                <div class="api-window"><div><b>GET</b> /candidate</div><div><b>POST</b> /vote/:candidateId</div><div><b>GET</b> /vote/counts</div></div>
+              </div>
+              <div class="card-content">
+                <p class="project-kicker">Backend application</p>
+                <h3>Voting System API</h3>
+                <p>A REST API for managing candidates, voter accounts, and votes.</p>
+                <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul>
+                <a class="inline-link" href="https://github.com/Karn-1/Voting-App-Nodejs" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+          <a class="all-projects inline-link" href="https://github.com/Karn-1" target="_blank" rel="noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section id="about" class="about-section section">
+        <div class="container about-layout">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> About me</p>
+            <h2>Developer and<br />engineering student.</h2>
+          </div>
+          <div class="about-copy">
+            <p>I study Computer Engineering at Delhi Technological University. I enjoy building useful interfaces and the backend services that power them, along with exploring data analysis and AI applications.</p>
+            <div class="stats">
+              <div><strong>600+</strong><span>DSA problems solved</span></div>
+              <div><strong>8.18</strong><span>Current CGPA</span></div>
+              <div><strong>2028</strong><span>Graduation year</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills-section section">
+        <div class="container">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Skills</p>
+          <h2>Tools I work with</h2>
+          <div class="skills-grid">
+            <div><h3>Languages</h3><ul class="skill-tags"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>C++</li><li>C</li><li>SQL</li></ul></div>
+            <div><h3>Web & backend</h3><ul class="skill-tags"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>WebSockets</li></ul></div>
+            <div><h3>Data & AI</h3><ul class="skill-tags"><li>MongoDB</li><li>Pandas</li><li>NumPy</li><li>Streamlit</li><li>RAG fundamentals</li></ul></div>
+            <div><h3>Tools & deployment</h3><ul class="skill-tags"><li>Git</li><li>GitHub</li><li>Vercel</li><li>Render</li><li>Postman</li><li>CI/CD</li></ul></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="achievements-section section">
+        <div class="container">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Highlights</p>
+          <h2>Achievements & leadership</h2>
+          <ul class="achievement-list">
+            <li>Semi-finalist, Flipkart GRiD 8.0</li>
+            <li>Team Lead, Smart India Hackathon 2025</li>
+            <li><a href="https://leetcode.com/u/Mohit-0-1/" target="_blank" rel="noreferrer">LeetCode · 1686 max rating ↗</a></li>
+            <li><a href="https://codeforces.com/profile/Mohit-0-1" target="_blank" rel="noreferrer">Codeforces · 1209 rating ↗</a></li>
+            <li>Member, Round Table DTU</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section section">
+        <div class="container">
+          <div class="contact-panel">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Contact</p>
+            <h2>Let’s get in touch.</h2>
+            <p>Have a project or opportunity in mind? Send me an email.</p>
+            <a class="button button-primary" href="mailto:mohit2024work@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+            <div class="social-links">
+              <a href="https://github.com/Karn-1" target="_blank" rel="noreferrer">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/karn-karn1/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+              <a href="https://leetcode.com/u/Mohit-0-1/" target="_blank" rel="noreferrer">LeetCode ↗</a>
+              <a href="https://codeforces.com/profile/Mohit-0-1" target="_blank" rel="noreferrer">Codeforces ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container">© <span id="year"></span> Mohit</div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
